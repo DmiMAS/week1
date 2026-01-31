@@ -1,0 +1,8 @@
+{
+  "headers": {
+    "/*": {
+      "X-Author": "dmitryymaslov";
+      "Access-Control-Allow-Origin": "*";
+    }
+  }
+}
